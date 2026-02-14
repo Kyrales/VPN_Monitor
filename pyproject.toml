@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "vpn-app-monitor"
+version = "0.1.0"
+description = ""
+authors = ["controlapi"]
+packages = [{ include = "*", from = "src" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+PySide6 = "^6.7.2"
+psutil = "^5.9.8"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.2"
+ruff = "^0.5.7"
+pip-tools = "^7.4.1"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
